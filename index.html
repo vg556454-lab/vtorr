@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projeto amostra</title>
+</head>
+<style>
+    body{
+        background-image:url("fundo3.jpg");
+        background-size:cover;
+        background-position:center;
+        background-repeat:no-repeat;
+    }
+
+    @media(max-width:600px){
+        body{
+            background-image:url("fundo5.jpg");
+            background-position:top;
+            background-size:100% 300%;
+        }
+    }
+
+    h1{
+        color:rgb(255, 255, 255);
+        font-size:30px;
+        text-align:center;
+        margin:10px auto 5px;
+    }
+
+    @media(max-width:600px){
+        h1{
+            font-size:28px;
+            color:rgb(255, 255, 255);
+        }
+    }
+    
+    h2{
+        color:rgb(255, 255, 255);
+        font-size:20px;
+        text-align:center;
+    }
+
+    @media(max-width:600px){
+        h2{
+            font-size:20px;
+            color:rgb(255, 255, 255);
+        }
+    }
+
+    img{
+        width:120px;
+        height:120px;
+        border-radius:50%;
+        margin:20px auto 10px;
+    }
+
+    @media(max-width:600px){
+        img{
+            width:110px;
+            height:110px;
+            border-radius:50%;
+        }
+    }
+
+    .container-img{
+        display:flex;
+        justify-content:center;
+    }
+
+    button{
+        border-radius:10px;
+        font-size:18px;
+        background-color:gray;
+        color:rgb(0, 0, 0);
+        width:350px;
+        padding:10px;
+        border:none;
+        cursor:pointer;
+        transition:0.7s;
+    }
+
+    button:hover{
+        transform:scale(1.02);
+    }
+
+    @media(max-width:600px){
+        button{
+            width:270px;
+            padding:15px;
+            font-size:20px;
+        }
+    }
+
+    .container-button{
+        display:flex;
+        justify-content:center;
+        flex-direction:column;
+        align-items:center;
+        gap:5px;
+    }
+</style>
+<body>
+    <div class="container-img">
+    <img src="foto10.jpg">
+    </div>
+
+    <h1>Barbearia Cleber</h1>
+    <h2>Mais do que um corte, uma experiencia!</h2>
+    <div class="container-button">
+        <a href="https://wa.me/5586995070074?text=olá,%20gostaria%20de%20agendar%20um%20horário.">
+    <button>WhatsApp</button>
+    </a>
+    <button>Site Oficial</button>
+    <button>Produtos</button>
+    </div>
+    
+</body>
+</html>
